@@ -161,6 +161,23 @@
 
 #regular-entry(
   [
+    #strong[Identifying trial-by-trial cognitive strategies in speed-accuracy trade-off through deep sequence modeling]
+
+  ],
+  [
+    Dec 2026
+
+  ],
+  main-column-second-row: [
+    #strong[Rick den Otter], Gabriel Weindel, Sjoerd Stuit, Leendert van Maanen
+
+    #link("https://doi.org/https://doi.org/10.1162/OPMI.a.411")[https:\/\/doi.org\/10.1162\/OPMI.a.411] (Open Mind: Discoveries in Cognitive Science)
+
+  ],
+)
+
+#regular-entry(
+  [
     #strong[Trial-level sequence modeling reveals hidden dynamics of dual-task interference]
 
   ],
@@ -169,24 +186,9 @@
 
   ],
   main-column-second-row: [
-    Rick den Otter, Anna Dame, Sjoerd Stuit, Leendert van Maanen
+    #strong[Rick den Otter], Anna Dame, Sjoerd Stuit, Leendert van Maanen
 
     #link("https://doi.org/10.1371/journal.pcbi.1014302")[10.1371\/journal.pcbi.1014302] (PLOS Computational Biology)
-
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[Identifying trial-by-trial cognitive strategies in speed-accuracy trade-off through deep sequence modeling]
-
-  ],
-  [
-    under review
-
-  ],
-  main-column-second-row: [
-    Rick den Otter, Gabriel Weindel, Sjoerd Stuit, Leendert van Maanen
 
   ],
 )
@@ -201,7 +203,22 @@
 
   ],
   main-column-second-row: [
-    Rick den Otter, Leendert van Maanen, Leon Kenemans, Daan van Rooij
+    #strong[Rick den Otter], Leendert van Maanen, Leon Kenemans, Daan van Rooij
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[Confidence emerges late in the cognitive-process sequence and does not transfer across tasks]
+
+  ],
+  [
+    in preparation
+
+  ],
+  main-column-second-row: [
+    #strong[Rick den Otter], Gabriel Weindel, Irene van de Vijver, Leendert van Maanen, Sjoerd Stuit
 
   ],
 )
@@ -224,6 +241,21 @@
 )
 
 == Conferences
+
+#regular-entry(
+  [
+    #strong[Helmholtz Institute - Perception day]
+
+  ],
+  [
+    Nov 2026
+
+  ],
+  main-column-second-row: [
+    Utrecht, the Netherlands (Invited talk)
+
+  ],
+)
 
 #regular-entry(
   [
@@ -317,7 +349,7 @@
 
 == Academic Service
 
-#strong[(Co)-reviewer:] eLife, Cognitive Computational Neuroscience conference
+#strong[(Co)-reviewer:] eLife, Nature Communications Psychology, Cognitive Computational Neuroscience conference
 
 == Teaching Experience
 

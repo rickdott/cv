@@ -43,9 +43,19 @@ cv:
           - 'Best first year project out of 150+ groups as voted by peers and teachers (2018)'
 
     publications:
+      - title: Identifying trial-by-trial cognitive strategies in speed-accuracy trade-off through deep sequence modeling
+        authors:
+          - __Rick den Otter__
+          - Gabriel Weindel
+          - Sjoerd Stuit
+          - Leendert van Maanen
+        doi: https://doi.org/10.1162/OPMI.a.411
+        url: https://direct.mit.edu/opmi/article/doi/10.1162/OPMI.a.411/140233/Identifying-Trial-by-Trial-Cognitive-Strategies-in
+        journal: "Open Mind: Discoveries in Cognitive Science"
+        date: 2026-12-08
       - title: Trial-level sequence modeling reveals hidden dynamics of dual-task interference
         authors:
-          - Rick den Otter
+          - __Rick den Otter__
           - Anna Dame
           - Sjoerd Stuit
           - Leendert van Maanen
@@ -53,19 +63,20 @@ cv:
         url: https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014302
         journal: PLOS Computational Biology
         date: 2026-05-20
-      - title: Identifying trial-by-trial cognitive strategies in speed-accuracy trade-off through deep sequence modeling
-        authors:
-          - Rick den Otter
-          - Gabriel Weindel
-          - Sjoerd Stuit
-          - Leendert van Maanen
-        date: under review
       - title: A Trial-Level Neural Predictor of Proactive Slowing and Stop-Signal Success
         authors:
-          - Rick den Otter
+          - __Rick den Otter__
           - Leendert van Maanen
           - Leon Kenemans
           - Daan van Rooij
+        date: in preparation
+      - title: Confidence emerges late in the cognitive-process sequence and does not transfer across tasks
+        authors:
+          - __Rick den Otter__
+          - Gabriel Weindel
+          - Irene van de Vijver
+          - Leendert van Maanen
+          - Sjoerd Stuit
         date: in preparation
 
 
@@ -76,10 +87,10 @@ cv:
           - Rick den Otter
 
     Conferences:
-      # - title: Helmholtz Institute - Perception day
-      #   authors:
-      #     - Utrecht, the Netherlands (Invited talk)
-      #   date: 2026-11
+      - title: Helmholtz Institute - Perception day
+        authors:
+          - Utrecht, the Netherlands (Invited talk)
+        date: 2026-11
       - title: CuttingGardens Groningen
         authors:
           - Groningen, the Netherlands (Invited talk)
@@ -107,7 +118,7 @@ cv:
   
     Academic Service:
       - label: (Co)-reviewer
-        details: 'eLife, Cognitive Computational Neuroscience conference'
+        details: 'eLife, Nature Communications Psychology, Cognitive Computational Neuroscience conference'
         
     Teaching Experience:
       - label: Machine Learning for Human Vision & Language (MSc Artificial Intelligence, Utrecht University)

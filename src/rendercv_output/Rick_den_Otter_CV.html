@@ -40,23 +40,23 @@
 <body>
     <article class="markdown-body">
         <h1>&lt;<cv.name>&gt;'s CV</h1>
-        <p>((<em> if cv.phone </em>))
-        - Phone: &lt;<cv.phone|replace("tel:", "")|replace("-"," ")>&gt;
-        ((<em> endif </em>))
-        ((<em> if cv.email </em>))
+        <p>((* if cv.phone <em>))
+        - Phone: &lt;&lt;cv.phone|replace("tel:", "")|replace("-"," ")&gt;&gt;
+        ((</em> endif <em>))
+        ((</em> if cv.email <em>))
         - Email: <a href="mailto:&lt;&lt;cv.email&gt;&gt;">&lt;<cv.email>&gt;</a>
-        ((<em> endif </em>))
-        ((<em> if cv.location </em>))
+        ((</em> endif <em>))
+        ((</em> if cv.location <em>))
         - Location: &lt;<cv.location>&gt;
-        ((<em> endif </em>))
-        ((<em> if cv.website </em>))
-        - Website: <a href="&lt;&lt;cv.website&gt;&gt;">&lt;<cv.website|replace("https://","")|replace("/","")>&gt;</a>
-        ((<em> endif </em>))
-        ((<em> if cv.social_networks </em>))
-            ((<em> for network in cv.social_networks </em>))
+        ((</em> endif <em>))
+        ((</em> if cv.website <em>))
+        - Website: <a href="&lt;&lt;cv.website&gt;&gt;">&lt;&lt;cv.website|replace("https://","")|replace("/","")&gt;&gt;</a>
+        ((</em> endif <em>))
+        ((</em> if cv.social_networks <em>))
+            ((</em> for network in cv.social_networks <em>))
         - &lt;<network.network>&gt;: <a href="&lt;&lt;network.url&gt;&gt;">&lt;<network.username>&gt;</a>
-            ((<em> endfor </em>))
-        ((<em> endif </em>))</p>
+            ((</em> endfor <em>))
+        ((</em> endif *))</p>
         <h1>&lt;<section_title>&gt;</h1>
         <h2><strong>Experimental Psychology, Utrecht University</strong>, PhD in Artificial Intelligence &amp; Cognitive Neuroscience -- Utrecht, the Netherlands</h2>
         <p>May 2024 – present</p>
@@ -78,21 +78,28 @@
         </li>
         </ul>
         <h1>&lt;<section_title>&gt;</h1>
+        <h2><strong>Identifying trial-by-trial cognitive strategies in speed-accuracy trade-off through deep sequence modeling</strong></h2>
+        <p>Dec 2026</p>
+        <p><strong>Rick den Otter</strong>, Gabriel Weindel, Sjoerd Stuit, Leendert van Maanen</p>
+        <p><a href="https://doi.org/https://doi.org/10.1162/OPMI.a.411">https://doi.org/10.1162/OPMI.a.411</a> (Open Mind: Discoveries in Cognitive Science)</p>
         <h2><strong>Trial-level sequence modeling reveals hidden dynamics of dual-task interference</strong></h2>
         <p>May 2026</p>
-        <p>Rick den Otter, Anna Dame, Sjoerd Stuit, Leendert van Maanen</p>
+        <p><strong>Rick den Otter</strong>, Anna Dame, Sjoerd Stuit, Leendert van Maanen</p>
         <p><a href="https://doi.org/10.1371/journal.pcbi.1014302">10.1371/journal.pcbi.1014302</a> (PLOS Computational Biology)</p>
-        <h2><strong>Identifying trial-by-trial cognitive strategies in speed-accuracy trade-off through deep sequence modeling</strong></h2>
-        <p>under review</p>
-        <p>Rick den Otter, Gabriel Weindel, Sjoerd Stuit, Leendert van Maanen</p>
         <h2><strong>A Trial-Level Neural Predictor of Proactive Slowing and Stop-Signal Success</strong></h2>
         <p>in preparation</p>
-        <p>Rick den Otter, Leendert van Maanen, Leon Kenemans, Daan van Rooij</p>
+        <p><strong>Rick den Otter</strong>, Leendert van Maanen, Leon Kenemans, Daan van Rooij</p>
+        <h2><strong>Confidence emerges late in the cognitive-process sequence and does not transfer across tasks</strong></h2>
+        <p>in preparation</p>
+        <p><strong>Rick den Otter</strong>, Gabriel Weindel, Irene van de Vijver, Leendert van Maanen, Sjoerd Stuit</p>
         <h1>&lt;<section_title>&gt;</h1>
         <h2><strong>NWO Small Compute Grant (310.000 compute units on Snellius)</strong></h2>
         <p>Feb 2026</p>
         <p>Rick den Otter</p>
         <h1>&lt;<section_title>&gt;</h1>
+        <h2><strong>Helmholtz Institute - Perception day</strong></h2>
+        <p>Nov 2026</p>
+        <p>Utrecht, the Netherlands (Invited talk)</p>
         <h2><strong>CuttingGardens Groningen</strong></h2>
         <p>Sept 2026</p>
         <p>Groningen, the Netherlands (Invited talk)</p>
@@ -112,7 +119,7 @@
         <p>Dec 2023</p>
         <p>Egmond aan Zee, the Netherlands (Poster presentation)</p>
         <h1>&lt;<section_title>&gt;</h1>
-        <p><strong>(Co)-reviewer:</strong> eLife, Cognitive Computational Neuroscience conference</p>
+        <p><strong>(Co)-reviewer:</strong> eLife, Nature Communications Psychology, Cognitive Computational Neuroscience conference</p>
         <h1>&lt;<section_title>&gt;</h1>
         <p><strong>Machine Learning for Human Vision &amp; Language (MSc Artificial Intelligence, Utrecht University):</strong> Teaching work groups, grading exams</p>
         <p><strong>Human Network Analysis (MSc Applied Data Science, Utrecht University):</strong> Teaching work groups, grading exams</p>

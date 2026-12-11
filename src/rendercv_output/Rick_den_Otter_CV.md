@@ -45,21 +45,23 @@ Sept 2017 – June 2021
 
 
 # <<section_title>>
+## **Identifying trial-by-trial cognitive strategies in speed-accuracy trade-off through deep sequence modeling**
+
+Dec 2026
+
+__Rick den Otter__, Gabriel Weindel, Sjoerd Stuit, Leendert van Maanen
+
+[https://doi.org/10.1162/OPMI.a.411](https://doi.org/https://doi.org/10.1162/OPMI.a.411) (Open Mind: Discoveries in Cognitive Science)
+
+
+
 ## **Trial-level sequence modeling reveals hidden dynamics of dual-task interference**
 
 May 2026
 
-Rick den Otter, Anna Dame, Sjoerd Stuit, Leendert van Maanen
+__Rick den Otter__, Anna Dame, Sjoerd Stuit, Leendert van Maanen
 
 [10.1371/journal.pcbi.1014302](https://doi.org/10.1371/journal.pcbi.1014302) (PLOS Computational Biology)
-
-
-
-## **Identifying trial-by-trial cognitive strategies in speed-accuracy trade-off through deep sequence modeling**
-
-under review
-
-Rick den Otter, Gabriel Weindel, Sjoerd Stuit, Leendert van Maanen
 
 
 
@@ -67,7 +69,15 @@ Rick den Otter, Gabriel Weindel, Sjoerd Stuit, Leendert van Maanen
 
 in preparation
 
-Rick den Otter, Leendert van Maanen, Leon Kenemans, Daan van Rooij
+__Rick den Otter__, Leendert van Maanen, Leon Kenemans, Daan van Rooij
+
+
+
+## **Confidence emerges late in the cognitive-process sequence and does not transfer across tasks**
+
+in preparation
+
+__Rick den Otter__, Gabriel Weindel, Irene van de Vijver, Leendert van Maanen, Sjoerd Stuit
 
 
 
@@ -81,6 +91,14 @@ Rick den Otter
 
 
 # <<section_title>>
+## **Helmholtz Institute - Perception day**
+
+Nov 2026
+
+Utrecht, the Netherlands (Invited talk)
+
+
+
 ## **CuttingGardens Groningen**
 
 Sept 2026
@@ -130,7 +148,7 @@ Egmond aan Zee, the Netherlands (Poster presentation)
 
 
 # <<section_title>>
-**(Co)-reviewer:** eLife, Cognitive Computational Neuroscience conference
+**(Co)-reviewer:** eLife, Nature Communications Psychology, Cognitive Computational Neuroscience conference
 
 # <<section_title>>
 **Machine Learning for Human Vision & Language (MSc Artificial Intelligence, Utrecht University):** Teaching work groups, grading exams
